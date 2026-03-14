@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Profissional</title>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <style>
+        :root {
+            --primary: #4169E1; /* Azul Royal */
+            --primary-dark: #27408B;
+            --bg: #050505;
+            --card-bg: #121212;
+            --text: #ffffff;
+            --text-secondary: #b0b0b0;
+        }
+
+        * { box-sizing: border-box; scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* --- Barra de Navegação --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(5, 5, 5, 0.9);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            border-bottom: 1px solid #222;
+        }
+
+        nav a { color: var(--text); text-decoration: none; margin-left: 20px; transition: 0.3s; }
+        nav a:hover { color: var(--primary); }
+
+        /* --- Hero Section --- */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #001a4d 0%, #050505 100%);
+            padding: 20px;
+        }
+
+        header h1 { 
+            font-size: clamp(2.5rem, 8vw, 4rem); 
+            margin: 0; 
+            color: var(--primary);
+            text-shadow: 0 0 20px rgba(65, 105, 225, 0.5);
+        }
+
+        /* --- Seções Gerais --- */
+        .container { max-width: 1100px; margin: auto; padding: 100px 20px; }
+        
+        h2 { 
+            font-size: 2rem; 
+            border-left: 5px solid var(--primary); 
+            padding-left: 15px; 
+            margin-bottom: 40px; 
+        }
+
+        /* --- Sobre Mim --- */
+        .about-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            color: var(--text-secondary);
+        }
+
+        /* --- Habilidades --- */
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill-tag {
+            background: var(--card-bg);
+            border: 1px solid var(--primary);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        /* --- Projetos (Para você editar) --- */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+
+
+
+
+
+
+         .card:hover {
+            border-color: var(--primary);
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(65, 105, 225, 0.2);
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid #222;
+            transition: 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card h3 { color: var(--primary); margin-top: 0; }
+        .card p { color: var(--text-secondary); font-size: 0.95rem; }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover { background: var(--primary-dark); }
+
+        /* --- Rodapé --- */
+        footer {
+            text-align: center;
+            padding: 50px;
+            border-top: 1px solid #222;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 768px) {
+            nav { justify-content: center; }
+            nav .links { display: none; } /* Oculta links em telas muito pequenas */
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div style="font-weight: bold; color: var(--primary); font-size: 1.5rem;">PORTFÓLIO</div>
+        <div class="links">
+            <a href="#sobre">Sobre</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+        </div>
+    </nav>
+
+    <header>
+        <h1>MATHEUS ANDRADE</h1>
+        <p style="font-size: 1.2rem; color: var(--text-secondary);">Desenvolvedor Python & Especialista Front-End</p>
+        <br>
+        <a href="#projetos" class="btn">Conhecer meu Trabalho</a>
+    </header>
+
+    <section id="sobre" class="container">
+        <div class="about-content">
+            <div>
+                <h2>Sobre Mim</h2>
+                <p>Olá! Sou um Desenvolvedor Python focado em Automações & Especialista em Interfaces Modernas (Front-End)". Com experiência em Python para automação e análise de dados, e um olhar aguçado para Design de sites com HTML e CSS.</p>
+                <p>Atualmente focado em criar soluções que unam funcionalidade técnica com design impactante.</p>
+            </div>
+            <div>
+                <h2>Habilidades</h2>
+                <div class="skills-grid">
+                    <div class="skill-tag">Python</div>
+                    <div class="skill-tag">Pandas</div>
+                    <div class="skill-tag">Softskills</div>
+                    <div class="skill-tag">HTML5 / CSS3</div>
+                    <div class="skill-tag">Git / GitHub</div>
+                    <div class="skill-tag">Inglês fluente</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="container">
+        <h2>Meus Projetos</h2>
+        <div class="grid">
+            
+            <div class="card">
+                <h3>Python Excel Manager</h3>
+                <p>Sistema CLI robusto para manipulação de arquivos .xlsx utilizando bibliotecas Pandas e Openpyxl. Inclui validação de dados e auto-gerenciamento de IDs.</p>
+                <a href="https://github.com/tomatt23/Gerenciador-de-Dados-Excel-Python-Pandas-" class="btn" target=”_blank”>Ver Repositório</a>
+            <div class="card">
+                <h3>IA Jarvisbot</h3>
+                <p>O Jarvis Royal é um chatbot desenvolvido em Python projetado para atuar como um guia interativo sobre tecnologias web (HTML, CSS, JS) e Python. O projeto foca em lógica de decisão, processamento de linguagem natural básico (baseado em palavras-chave) e exportação de logs de dados.</p>
+                <a href="https://github.com/tomatt23/jarvisbot" class="btn" target="blank">Ver Repositório</a>
+            </div>
+
+            <div class="card">
+                <h3>Projeto Futuro</h3>
+                <p>Em breve, novas soluções de software e interfaces criativas serão adicionadas aqui. Fique de olho!</p>
+                <a href="https://github.com/tomatt23" class="btn" target="blank">GitHub</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contato">
+        <p>Vamos trabalhar juntos?</p>
+        <p>Email: matheusandrade23dev@gmail.com</p>
+        <div style="margin-top: 20px;">
+            <a href="https://github.com/tomatt23" style="color: var(--primary); text-decoration: none;" target="blank">GitHub</a> | 
+            <a href="https://www.linkedin.com/in/matheus-andrade-1801202a6/" style="color: var(--primary); text-decoration: none;" target="blank">LinkedIn</a>
+        </div>
+        <p style="margin-top: 40px; font-size: 0.8rem;">© 2026 - Desenvolvido por Matheus Andrade</p>
+    </footer>
+</body>
+</html>
